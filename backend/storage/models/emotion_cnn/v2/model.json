@@ -1,0 +1,29 @@
+{
+  "format": "fedmind-weights-v1",
+  "model_name": "emotion_cnn",
+  "version": 2,
+  "generatedBy": "FedMind Aggregation Pipeline",
+  "weightsManifest": [
+    {
+      "paths": [
+        "weights.json"
+      ],
+      "weights": [
+        {
+          "name": "layer_0",
+          "shape": [
+            128
+          ],
+          "dtype": "float32"
+        },
+        {
+          "name": "layer_1",
+          "shape": [
+            128
+          ],
+          "dtype": "float32"
+        }
+      ]
+    }
+  ]
+}
